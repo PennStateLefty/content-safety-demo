@@ -1,0 +1,5 @@
+jupyter
+python-dotenv
+ollama
+azure-ai-contentsafety
+azure-identity
